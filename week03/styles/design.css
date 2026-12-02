@@ -16,7 +16,6 @@ footer {
 
 h1 {
 	border-bottom: 1px solid rgba(0, 0, 0, 0.1);
-	text-align: center;
 }
 
 main {
@@ -26,13 +25,10 @@ main {
 
 h2 {
 	color: navy;
-	text-align: center;
+	text-align: left;
 	grid-column: 1/-1;
 }
 
-h3{
-	text-align: center;
-}
 
 article p {
 	text-align: justify;
