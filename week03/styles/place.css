@@ -1,0 +1,65 @@
+@media screen and (min-width:768px) {
+
+    main {
+        position: relative;
+
+    }
+
+    .hero img {
+        width: 100%;
+        height: 650px;
+        object-fit: cover;
+        object-position: center 50%;
+    }
+
+    .data, .weather {
+        position: absolute;
+        padding: 20px;
+        background-color: rgba(255, 255, 255, 0.9);
+        width: 280px;
+
+    }
+
+    .data h2, .weather h2 {
+        background-color: rgb(16, 67, 15);
+        color: white;
+        padding: 15px 20px;
+        text-align: left;
+        margin-left: -30px;
+        margin-right: 15px;
+        margin-bottom: 20px;
+    }
+
+    .data {
+        top: 30px;
+        left: 30px;
+        
+    }
+    
+    .weather {
+        bottom: 30px;
+        right: 30px;
+
+    }
+
+    .weather img {
+        display: none;
+    }
+
+    .weather-title::after {
+        content: "";
+        display: inline-block;
+        width: 35px;
+        height: 35px;
+        background-image: url("../images/WeatherUtah.svg");
+        background-size: contain;
+        background-repeat: no-repeat;
+        vertical-align: middle;
+        margin-left: 15px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+}
