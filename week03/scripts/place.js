@@ -17,8 +17,8 @@ function calculateWindChill(temperature, windSpeed) {
   );
 }
 
-const temperature = parseFloat(document.querySelector("#temperature").textContent);
-const windSpeed = parseFloat(document.querySelector("#windSpeed").textContent);
+const temperature = 17;
+const windSpeed = 5;
 const windChillOutput = document.querySelector("#windChill");
 
 if (temperature <= 50 && windSpeed > 3) {
